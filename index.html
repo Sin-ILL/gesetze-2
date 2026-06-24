@@ -28,10 +28,9 @@
     .card{margin:12px 0;overflow:hidden}.card-head{padding:18px 20px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:12px;background:#fbfdff}.card h3{margin:0;font-size:1.2rem}.tag{font-size:.8rem;color:#28668d;background:var(--blue2);border:1px solid #ccecff;border-radius:999px;padding:5px 9px;align-self:flex-start}
     .card-body{padding:18px 20px}.plain{margin:0 0 14px;color:#2c3c49}.mini{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:14px 0}.box{background:#f7fbfe;border:1px solid var(--line);border-radius:14px;padding:13px}.box strong{display:block;margin-bottom:6px}.box ul{margin:6px 0 0 20px;padding:0}.quote{border-left:4px solid var(--blue);background:#f7fbfe;padding:12px 14px;border-radius:10px;margin:12px 0;color:#2a3d4e}
     details{border-top:1px solid var(--line);padding:0 20px}summary{cursor:pointer;padding:14px 0;font-weight:650;color:#21465f}.law{white-space:pre-wrap;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.9rem;background:#fbfdff;border:1px solid var(--line);border-radius:12px;padding:14px;margin:0 0 18px;color:#203040;max-height:280px;overflow:auto}
-    .cases{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.casebox{padding:15px}.casebox h3{margin:0 0 8px;font-size:1rem}.casebox p{margin:0 0 10px;color:#4c5f70}.casebox a{color:var(--accent);font-weight:700;text-decoration:none}
     .hidden{display:none!important}.empty{display:none;background:#fff;border:1px dashed #b7d7eb;border-radius:16px;padding:18px;color:var(--muted)}
-    @media(max-width:880px){main{grid-template-columns:1fr}aside{position:static}.search{min-width:100%;width:100%}.top{align-items:flex-start;flex-direction:column}.mini,.cases{grid-template-columns:1fr}}
-    @media print{header,aside,.tools,.hint,.cases{display:none}main{display:block}.card{box-shadow:none;break-inside:avoid}.law{max-height:none}}
+    @media(max-width:880px){main{grid-template-columns:1fr}aside{position:static}.search{min-width:100%;width:100%}.top{align-items:flex-start;flex-direction:column}.mini{grid-template-columns:1fr}}
+    @media print{header,aside,.tools,.hint{display:none}main{display:block}.card{box-shadow:none;break-inside:avoid}.law{max-height:none}}
   </style>
 </head>
 <body>
@@ -51,7 +50,14 @@
   <div class="content">
     <div class="hero">
       <h2>Berufsbildungsgesetz verständlich erklärt</h2>
-      <div class="hint"><span class="chip active" data-filter="all">Alle</span><span class="chip" data-filter="ausbildung">Ausbildung</span><span class="chip" data-filter="nachweis">Ausbildungsnachweis</span><span class="chip" data-filter="arbeitszeit">Arbeitszeit</span><span class="chip" data-filter="zusatz">Weitere Regeln</span></div>
+      <div class="hint">
+        <span class="chip active" data-filter="all">Alle</span>
+        <span class="chip" data-filter="ausbildung">Ausbildung</span>
+        <span class="chip" data-filter="nachweis">Ausbildungsnachweis</span>
+        <span class="chip" data-filter="arbeitszeit">Arbeitszeit</span>
+        <span class="chip" data-filter="zusatz">Weitere Regeln</span>
+        <span class="chip" data-filter="urlaub">Urlaub</span>
+      </div>
     </div>
 
     <div id="empty" class="empty">Keine passenden Einträge gefunden.</div>
@@ -63,7 +69,16 @@
         <div class="card-head"><h3>§ 13 BBiG – Verhalten während der Berufsausbildung</h3><span class="tag">Pflichten der Auszubildenden</span></div>
         <div class="card-body">
           <p class="plain">Auszubildende müssen aktiv daran mitarbeiten, das Ausbildungsziel zu erreichen. Dazu gehören sorgfältiges Arbeiten, Teilnahme an Ausbildungsmaßnahmen, Einhalten berechtigter Weisungen und das Führen des Ausbildungsnachweises.</p>
-          <div class="mini"><div class="box"><strong>Wichtig für die Prüfung</strong><ul><li>Aufgaben sorgfältig ausführen</li><li>Berufsschule und Ausbildungsmaßnahmen wahrnehmen</li><li>Ausbildungsnachweis führen</li></ul></div><div class="box"><strong>Prüffragen</strong><ul><li>Geht es um eine Pflicht der Auszubildenden?</li><li>Wurde der Ausbildungsnachweis geführt?</li><li>Gab es Gelegenheit dazu?</li></ul></div></div>
+          <div class="mini">
+            <div class="box">
+              <strong>Wichtig für die Prüfung</strong>
+              <ul><li>Aufgaben sorgfältig ausführen</li><li>Berufsschule und Ausbildungsmaßnahmen wahrnehmen</li><li>Ausbildungsnachweis führen</li></ul>
+            </div>
+            <div class="box">
+              <strong>Prüffragen</strong>
+              <ul><li>Geht es um eine Pflicht der Auszubildenden?</li><li>Wurde der Ausbildungsnachweis geführt?</li><li>Gab es Gelegenheit dazu?</li></ul>
+            </div>
+          </div>
         </div>
         <details><summary>Gesetzestext anzeigen</summary><div class="law">Auszubildende haben sich zu bemühen, die berufliche Handlungsfähigkeit zu erwerben, die zum Erreichen des Ausbildungsziels erforderlich ist. Sie sind insbesondere verpflichtet,
 
@@ -77,11 +92,42 @@
 8. den Empfang der Vertragsabfassung zu bestätigen.</div></details>
       </article>
 
-      <article class="card" id="p14" data-tags="ausbildung nachweis ausbilder pflichten lager tätigkeiten ausbildungszweck">
+      <article class="card" id="p14" data-tags="ausbildung nachweis ausbilder pflichten lager tätigkeiten ausbildungszweck prüfungsvorbereitung">
         <div class="card-head"><h3>§ 14 BBiG – Berufsausbildung</h3><span class="tag">Pflichten der Ausbildenden</span></div>
         <div class="card-body">
           <p class="plain">Ausbildende müssen die Ausbildung so planen und durchführen, dass das Ausbildungsziel erreicht werden kann. Aufgaben dürfen Auszubildenden nur übertragen werden, wenn sie dem Ausbildungszweck dienen und körperlich angemessen sind.</p>
-          <div class="mini"><div class="box"><strong>Wichtig für die Prüfung</strong><ul><li>Ausbildung muss planmäßig sein</li><li>Ausbildungsziel steht im Mittelpunkt</li><li>Ausbildungsnachweise müssen ermöglicht und kontrolliert werden</li><li>Ausbildungsfremde Tätigkeiten sind kritisch zu prüfen</li></ul></div><div class="box"><strong>Prüffragen</strong><ul><li>Passt die Aufgabe zum Ausbildungsberuf?</li><li>Werden wichtige Ausbildungsinhalte verpasst?</li><li>Gibt es Zeit für den Ausbildungsnachweis am Arbeitsplatz?</li></ul></div></div>
+          <div class="mini">
+            <div class="box">
+              <strong>Wichtig für die Prüfung</strong>
+              <ul><li>Ausbildung muss planmäßig sein</li><li>Ausbildungsziel steht im Mittelpunkt</li><li>Ausbildungsnachweise müssen ermöglicht und kontrolliert werden</li><li>Ausbildungsfremde Tätigkeiten sind kritisch zu prüfen</li></ul>
+            </div>
+            <div class="box">
+              <strong>Prüffragen</strong>
+              <ul><li>Passt die Aufgabe zum Ausbildungsberuf?</li><li>Werden wichtige Ausbildungsinhalte verpasst?</li><li>Gibt es Zeit für den Ausbildungsnachweis am Arbeitsplatz?</li></ul>
+            </div>
+          </div>
+
+          <div class="box">
+            <strong>Einsatz in anderen Bereichen</strong>
+            <p class="plain">Auszubildende können auch in anderen Bereichen des Betriebs eingesetzt werden, wenn die Tätigkeiten noch einen Bezug zur Ausbildung haben.</p>
+            <ul>
+              <li>Lernen Auszubildende dort etwas, das zu ihrem Ausbildungsberuf passt?</li>
+              <li>Ist der Einsatz zeitlich begrenzt?</li>
+              <li>Werden wichtige Ausbildungsinhalte dadurch nicht dauerhaft verdrängt?</li>
+            </ul>
+            <p class="plain">Problematisch wird es vor allem dann, wenn Auszubildende längere Zeit überwiegend einfache Hilfstätigkeiten erledigen, die kaum etwas mit dem Ausbildungsziel zu tun haben.</p>
+          </div>
+
+          <div class="box">
+            <strong>Prüfungsvorbereitung im Betrieb</strong>
+            <p class="plain">Vor der Abschlussprüfung bereiten sich Auszubildende häufig zusätzlich vor. Ein allgemeiner Anspruch auf zusätzliche Lernzeit während der Arbeitszeit ergibt sich daraus nicht automatisch.</p>
+            <p class="plain">Der Ausbildungsbetrieb muss die Ausbildung aber so durchführen, dass das Ausbildungsziel erreicht werden kann. Deshalb kann es sinnvoll sein, bei starker Belastung über Unterstützung zu sprechen.</p>
+            <ul>
+              <li>Bleibt neben den betrieblichen Aufgaben genug Raum für die Prüfungsvorbereitung?</li>
+              <li>Sind kurz vor der Prüfung besonders viele Aufgaben eingeplant?</li>
+              <li>Kann der Betrieb organisatorisch unterstützen, zum Beispiel durch Entlastung oder feste Lernzeiten?</li>
+            </ul>
+          </div>
         </div>
         <details><summary>Gesetzestext anzeigen</summary><div class="law">(1) Ausbildende haben
 
@@ -99,6 +145,7 @@
 
     <section class="group" data-group="arbeitszeit">
       <h2 class="group-title">Arbeitszeit und Berufsschule</h2>
+
       <article class="card" id="p15" data-tags="arbeitszeit berufsschule freistellung prüfung">
         <div class="card-head"><h3>§ 15 BBiG – Freistellung und Anrechnung</h3><span class="tag">Berufsschule & Prüfungen</span></div>
         <div class="card-body"><p class="plain">Auszubildende müssen für Berufsschule, Prüfungen und bestimmte Ausbildungsmaßnahmen freigestellt werden. Diese Zeiten werden auf die Ausbildungszeit angerechnet.</p></div>
@@ -113,20 +160,75 @@
 (3) Für Auszubildende unter 18 Jahren gilt das Jugendarbeitsschutzgesetz.</div></details>
       </article>
 
+      <article class="card" id="urlaub" data-tags="urlaub urlaubsantrag bundesurlaubsgesetz erholungsurlaub ablehnung betriebliche gründe">
+        <div class="card-head"><h3>Urlaub beantragt – und jetzt?</h3><span class="tag">Urlaub</span></div>
+        <div class="card-body">
+          <p class="plain">Auch Auszubildende haben Anspruch auf Urlaub. Damit Urlaub stattfinden kann, muss er vorher beim Arbeitgeber beantragt und genehmigt werden.</p>
+          <div class="mini">
+            <div class="box">
+              <strong>Darf ein Urlaubsantrag abgelehnt werden?</strong>
+              <ul><li>Ja, wenn wichtige Gründe im Betrieb dagegen sprechen.</li><li>Zum Beispiel bei plötzlichem Personalausfall.</li><li>Oder bei unerwartet hohem Arbeitsanfall.</li></ul>
+            </div>
+            <div class="box">
+              <strong>Wichtig für die Prüfung</strong>
+              <ul><li>Welche Gründe nennt der Arbeitgeber?</li><li>War das Problem vorher bekannt?</li><li>Wurden mögliche Lösungen geprüft?</li></ul>
+            </div>
+          </div>
+          <p class="plain">Der Arbeitgeber muss Urlaubswünsche berücksichtigen. Er darf sie aber ablehnen, wenn wichtige betriebliche Gründe entgegenstehen. Dabei müssen die Interessen des Beschäftigten und die Bedürfnisse des Betriebs abgewogen werden.</p>
+          <p class="plain">Ein Betrieb muss seine Personalplanung rechtzeitig organisieren. Wenn ein Personalengpass schon lange vorher bekannt war, spricht das eher dafür, dass der Betrieb besser hätte planen müssen. Dann sollte genauer geprüft werden, ob die Ablehnung des Urlaubs wirklich gerechtfertigt ist.</p>
+          <div class="quote"><strong>Einfach merken:</strong> Urlaub darf nicht ohne Grund abgelehnt werden. Ob eine Ablehnung gerechtfertigt ist, muss immer im Einzelfall geprüft werden.</div>
+        </div>
+        <details><summary>Gesetzliche Grundlage anzeigen</summary><div class="law">§ 1 Bundesurlaubsgesetz (BUrlG)
+
+Jeder Arbeitnehmer hat Anspruch auf bezahlten Erholungsurlaub.
+
+§ 7 Abs. 1 Bundesurlaubsgesetz (BUrlG)
+
+Urlaubswünsche sollen berücksichtigt werden, wenn keine wichtigen betrieblichen Gründe oder Urlaubswünsche anderer Beschäftigter dagegen sprechen.</div></details>
+      </article>
+
       <article class="card" id="b87" data-tags="arbeitszeit mitbestimmung betriebsrat beginn ende">
         <div class="card-head"><h3>BetrVG § 87 – Mitbestimmung bei Arbeitszeiten</h3><span class="tag">Beginn und Ende der Arbeitszeit</span></div>
-        <div class="card-body"><p class="plain">Der Betriebsrat hat in bestimmten sozialen Angelegenheiten mitzubestimmen. Dazu gehören Beginn und Ende der täglichen Arbeitszeit, Pausen sowie die Verteilung der Arbeitszeit auf die einzelnen Wochentage.</p><div class="mini"><div class="box"><strong>Wichtig</strong><ul><li>Es geht um die Lage der Arbeitszeit</li><li>Auch Pausen können betroffen sein</li><li>Die Regel betrifft die Verteilung auf Wochentage</li></ul></div><div class="box"><strong>Einfach erklärt</strong><ul><li>Der Arbeitgeber entscheidet solche Fragen nicht immer allein</li><li>Der Betriebsrat hat hier ein Mitbestimmungsrecht</li><li>Das betrifft allgemeine Arbeitszeitregelungen</li></ul></div></div></div>
+        <div class="card-body">
+          <p class="plain">Der Betriebsrat hat in bestimmten sozialen Angelegenheiten mitzubestimmen. Dazu gehören Beginn und Ende der täglichen Arbeitszeit, Pausen sowie die Verteilung der Arbeitszeit auf die einzelnen Wochentage.</p>
+          <div class="mini">
+            <div class="box">
+              <strong>Wichtig</strong>
+              <ul><li>Es geht um die Lage der Arbeitszeit</li><li>Auch Pausen können betroffen sein</li><li>Die Regel betrifft die Verteilung auf Wochentage</li></ul>
+            </div>
+            <div class="box">
+              <strong>Einfach erklärt</strong>
+              <ul><li>Der Arbeitgeber entscheidet solche Fragen nicht immer allein</li><li>Der Betriebsrat hat hier ein Mitbestimmungsrecht</li><li>Das betrifft allgemeine Arbeitszeitregelungen</li></ul>
+            </div>
+          </div>
+        </div>
         <details><summary>Gesetzeshinweis anzeigen</summary><div class="law">BetrVG § 87 Absatz 1 Nummer 2 betrifft die Mitbestimmung bei Beginn und Ende der täglichen Arbeitszeit einschließlich der Pausen sowie bei der Verteilung der Arbeitszeit auf die einzelnen Wochentage.</div></details>
       </article>
     </section>
 
     <section class="group" data-group="zusatz">
       <h2 class="group-title">Weitere hilfreiche Regelungen</h2>
-      <article class="card" id="p25" data-tags="zusatz unabdingbarkeit nachteil vereinbarung">
+
+      <article class="card" id="p25" data-tags="zusatz unabdingbarkeit nachteil vereinbarung schutz">
         <div class="card-head"><h3>§ 25 BBiG – Unabdingbarkeit</h3><span class="tag">Schutzregel</span></div>
-        <div class="card-body"><p class="plain">Vereinbarungen, die für Auszubildende schlechter sind als die gesetzlichen Schutzvorschriften, sind nicht wirksam.</p></div>
+        <div class="card-body">
+          <p class="plain">Der Begriff „Unabdingbarkeit“ bedeutet: Von bestimmten Schutzvorschriften des Berufsbildungsgesetzes darf nicht einfach zu Lasten der Auszubildenden abgewichen werden.</p>
+          <div class="mini">
+            <div class="box">
+              <strong>Einfach erklärt</strong>
+              <ul><li>Eine Vereinbarung darf Auszubildende nicht schlechter stellen als das Gesetz.</li><li>Der Betrieb kann Schutzregeln nicht einfach per Vertrag ausschließen.</li><li>Auch mündliche Absprachen ändern daran nichts.</li></ul>
+            </div>
+            <div class="box">
+              <strong>Woran man denken kann</strong>
+              <ul><li>Soll auf gesetzliche Rechte verzichtet werden?</li><li>Ist eine Regelung für Auszubildende deutlich ungünstiger als das Gesetz?</li><li>Wird etwas verlangt, obwohl das BBiG eigentlich Schutz bietet?</li></ul>
+            </div>
+          </div>
+          <p class="plain">Wenn also im Vertrag, in einer internen Regel oder in einer Absprache etwas steht, das für Auszubildende schlechter ist als die gesetzlichen Schutzvorschriften, ist diese Regelung in der Regel nicht wirksam.</p>
+          <div class="quote"><strong>Merksatz:</strong> Was das Gesetz Auszubildenden als Schutz gibt, kann nicht einfach durch eine ungünstigere Vereinbarung gestrichen werden.</div>
+        </div>
         <details><summary>Gesetzestext anzeigen</summary><div class="law">Eine Vereinbarung, die zuungunsten Auszubildender von den Vorschriften dieses Teils des Gesetzes abweicht, ist nichtig.</div></details>
       </article>
+
       <article class="card" id="p27" data-tags="zusatz ausbildungsstätte eignung ausbildung">
         <div class="card-head"><h3>§ 27 BBiG – Eignung der Ausbildungsstätte</h3><span class="tag">Ausbildungsbetrieb</span></div>
         <div class="card-body"><p class="plain">Ein Betrieb darf nur ausbilden, wenn er dafür geeignet ist. Können Inhalte nicht vollständig im Betrieb vermittelt werden, müssen sie durch andere Ausbildungsmaßnahmen ergänzt werden.</p></div>
